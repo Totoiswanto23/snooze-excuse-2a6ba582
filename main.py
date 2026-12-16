@@ -1,17 +1,21 @@
-"""The Funniest One-Line Excuse for Hitting Snooze — entry (115 characters, limit 120)."""
+"""Snooze excuse: one line to entry.txt."""
 
 import os
 from pathlib import Path
 
-ENTRY = 'My bed just offered nine more minutes with no meetings, no pants, and no consequences. It would be rude to decline.'
+LINE = (
+    "My bed just offered nine more minutes with no meetings, no pants, "
+    "and no consequences. It would be rude to decline."
+)
 
 
-def main() -> None:
-    assert 1 <= len(ENTRY) <= 120
-    out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    out.mkdir(parents=True, exist_ok=True)
-    (out / "entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
+def emit() -> None:
+    # Nine more minutes; the gate is 120 characters, one line.
+    assert "\n" not in LINE and len(LINE) <= 120
+    folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "entry.txt").write_text(LINE + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main()
+    emit()
