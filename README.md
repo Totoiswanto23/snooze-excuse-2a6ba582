@@ -8,6 +8,6 @@ Prints the snooze excuse as one line into `/output/entry.txt`.
 
 Run it with `python3 main.py`, then read `/output/entry.txt`.
 
-Bounty: https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582?utm_source=github&utm_medium=readme&utm_campaign=snooze-excuse-2a6ba582
+Bounty: [the snooze excuse bounty on make.fun](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582?utm_source=github&utm_medium=readme&utm_campaign=snooze-excuse-2a6ba582)
 
 Built for make.fun — join with ref=r011v8ch: https://make.fun/?ref=r011v8ch
